@@ -1,0 +1,94 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.art {
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.art svg {
+  transition: transform 0.7s var(--ease);
+}
+
+.card:hover .art svg {
+  transform: scale(1.045);
+}
+
+.title {
+  margin-bottom: 10px;
+  font-size: clamp(27px, 2.4vw, 35px);
+  line-height: 1.1;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.text {
+  max-width: 54ch;
+}
+
+.link {
+  display: block;
+  margin-top: 18px;
+}
+
+.plain {
+  animation: pop 0.5s var(--ease);
+}
+
+.plain .body {
+  padding-top: 24px;
+}
+
+@keyframes pop {
+  from {
+    transform: translateY(22px);
+    opacity: 0.3;
+  }
+}
+
+.tile {
+  background: var(--sand);
+}
+
+.tile .body {
+  padding: clamp(24px, 2.6vw, 36px);
+}
+
+.wide {
+  flex-flow: row wrap;
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.wide .art {
+  flex: 3 1 520px;
+  min-width: 0;
+}
+
+.wide .body {
+  flex: 2 1 340px;
+  min-width: 0;
+  padding: clamp(28px, 3.4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.wide .title {
+  margin-bottom: 16px;
+  font-size: clamp(32px, 3.2vw, 46px);
+  line-height: 1.04;
+  font-stretch: 108%;
+}
+
+.wide .text {
+  max-width: 40ch;
+}
+
+.wide .link {
+  margin-top: 0;
+}

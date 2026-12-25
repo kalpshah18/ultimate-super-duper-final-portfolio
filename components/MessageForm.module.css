@@ -1,0 +1,62 @@
+.panel {
+  flex: 2 1 380px;
+  min-width: 0;
+  padding: clamp(40px, 5vw, 76px) clamp(20px, 4vw, 56px);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.title {
+  font-size: 32px;
+  line-height: 1.1;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.panel label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 650;
+}
+
+.panel input,
+.panel textarea {
+  width: 100%;
+  min-height: 54px;
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 0;
+  background: var(--sand);
+  color: var(--ink);
+  font:
+    500 18px/1.45 var(--font-archivo),
+    Arial,
+    sans-serif;
+}
+
+.panel input:focus,
+.panel textarea:focus {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+}
+
+.grow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel textarea {
+  flex: 1;
+  min-height: 200px;
+  resize: vertical;
+}
+
+.send {
+  background: var(--ink);
+  color: var(--cream);
+}

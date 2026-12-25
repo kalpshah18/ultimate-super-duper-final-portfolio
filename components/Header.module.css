@@ -1,0 +1,32 @@
+.header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 32px;
+  padding: 18px var(--gutter);
+  background: var(--ink);
+}
+
+.header[data-tone="red"] {
+  background: var(--red);
+}
+
+.name {
+  padding: 10px 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  gap: clamp(20px, 2.2vw, 32px);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.nav a {
+  padding: 10px 0;
+}

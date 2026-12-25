@@ -1,0 +1,25 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--red);
+}
+
+.main {
+  flex: 3 1 520px;
+  min-width: 0;
+  padding: clamp(40px, 5vw, 76px) var(--gutter) 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.email {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: clamp(24px, 3.9vw, 56px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
