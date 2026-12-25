@@ -77,9 +77,12 @@ export default function ExperiencePage() {
       <section className={s.results}>
         <h2 className="section-title">Results</h2>
         <div className={s.resultGrid}>
-          {results.map(({ place, title, detail }) => (
+          {results.map(({ place, field, title, detail }) => (
             <div key={title}>
-              <div className={s.place}>{place}</div>
+              <div className={s.place}>
+                {place}
+                {field && <span className={s.field}>/{field}</span>}
+              </div>
               <h3>{title}</h3>
               <p>{detail}</p>
             </div>
