@@ -208,6 +208,13 @@
   color: var(--red);
 }
 
+/* "/1,500+": how many entered, set smaller so the rank leads */
+.field {
+  margin-left: 0.08em;
+  font-size: 0.46em;
+  letter-spacing: -0.02em;
+}
+
 @media (max-width: 600px) {
   .next {
     min-height: 320px;

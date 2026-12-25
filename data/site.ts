@@ -3,7 +3,7 @@ export const site = {
   role: "Quantitative Developer",
   url: "https://kalpshah.in",
   description:
-    "Kalp Shah, Quantitative Developer. Electrical Engineering at IIT Gandhinagar, joining Graviton Research Capital in 2027.",
+    "Kalp Shah, Quantitative Developer. EECS at IIT Gandhinagar, joining Graviton Research Capital in 2027.",
   email: "kalpshah1808@gmail.com",
 };
 

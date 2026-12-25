@@ -42,10 +42,11 @@ export default function Home() {
           />
         </div>
         <div className={s.text}>
-          <h2 className={s.title}>Electrical Engineering at IIT Gandhinagar, class of 2028</h2>
+          <h2 className={s.title}>EECS at IIT Gandhinagar, Class of 2028</h2>
           <p>
-            I am taking a minor in Computer Science alongside the degree. Most of my work sits between models and
-            machines: sharing GPUs fairly, measuring floods through one camera, matching orders in under a microsecond.
+            I am pursuing a B.Tech in Electrical Engineering with a minor in Computer Science. Most of my work sits
+            between models and machines: sharing GPUs fairly, measuring floods through one camera, matching orders in under
+            a microsecond.
           </p>
           <p>
             On campus I coordinate the Technical Council’s 13+ clubs, led our 91-person Inter IIT Tech Meet contingent,

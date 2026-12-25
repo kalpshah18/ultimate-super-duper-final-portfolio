@@ -2,23 +2,26 @@
   position: relative;
   display: flex;
   flex-wrap: wrap;
-  min-height: 780px;
+  /* Header is 87px tall: header and hero together fill one screen. */
+  min-height: min(780px, calc(100svh - 87px));
   background: var(--ink);
 }
 
 .copy {
   flex: 999 1 560px;
   min-width: 0;
-  padding: 28px var(--gutter) 56px;
+  padding: 28px var(--gutter) clamp(32px, 5.5svh, 56px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 44px;
+  gap: 32px;
 }
 
 .name {
   width: 100%;
-  max-width: 760px;
+  /* Shrinks on short screens so the title stays in view. 330px is everything
+     above and below the lettering: header, padding, gap and title. */
+  max-width: clamp(340px, calc((100svh - 330px) * 1.5), 760px);
   aspect-ratio: 69 / 46;
 }
 
@@ -32,7 +35,7 @@
 }
 
 .title {
-  flex: 1 1 420px;
+  flex: 1 1 360px;
   max-width: 560px;
   font-size: clamp(38px, 4.4vw, 64px);
   line-height: 1.02;
