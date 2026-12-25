@@ -43,5 +43,5 @@ export const leadership = [
 
 export const results = [
   { place: "1st", field: null, title: "GIFT FutureLab Grand Challenge", detail: "With Chirayu, 2026–27" },
-  { place: "23", field: "1,500+", title: "AMS Derive, finalist", detail: "Top 2% of applicants" },
+  { place: "23", field: "1,500+", title: "AMS Derive, finalist", detail: "Sponsored by Jane Street and QRT" },
 ];
