@@ -25,6 +25,7 @@ Needs Node 20.9 or newer.
 | Project illustrations | `components/art/` |
 | Photos | `public/images/` |
 | CV | replace `public/assets/Kalp_CV.pdf` (`/cv` redirects to it) |
+| Transcript | replace `public/assets/Transcript.pdf` and the page images `public/images/transcript-1.png` and `transcript-2.png` (`/transcript`, not in the nav or search) |
 
 `app/opengraph-image.png` is the link preview picture. It is a still, so remake it if the headline or portrait changes.
 

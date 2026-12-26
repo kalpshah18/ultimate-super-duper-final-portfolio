@@ -1,0 +1,55 @@
+.top {
+  padding: clamp(40px, 5vw, 76px) var(--gutter) clamp(40px, 4vw, 60px);
+}
+
+.heading {
+  font-size: clamp(42px, 10.5vw, 156px);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 56px;
+  margin-top: 40px;
+}
+
+.row p {
+  max-width: 46ch;
+  font-size: 20px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.open {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.download {
+  border: 2px solid currentColor;
+}
+
+.pages {
+  display: grid;
+  justify-items: center;
+  gap: 32px;
+  padding: clamp(24px, 4.5vw, 64px) clamp(12px, 4.5vw, 64px);
+  background: var(--sand);
+}
+
+.pages a {
+  width: 100%;
+  max-width: 960px;
+  color: var(--ink);
+}
+
+.page {
+  width: 100%;
+  height: auto;
+}

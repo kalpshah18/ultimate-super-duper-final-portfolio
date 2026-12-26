@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [{ source: "/cv", destination: "/assets/Kalp_CV.pdf", permanent: false }];
   },
+  // The transcript is shared by link, not through search results.
+  async headers() {
+    return [{ source: "/assets/Transcript.pdf", headers: [{ key: "X-Robots-Tag", value: "noindex" }] }];
+  },
 };
 
 export default nextConfig;
