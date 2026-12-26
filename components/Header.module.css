@@ -30,3 +30,11 @@
 .nav a {
   padding: 10px 0;
 }
+
+/* Four tabs on one line on the narrowest phones */
+@media (max-width: 370px) {
+  .nav {
+    gap: 12px;
+    font-size: 15px;
+  }
+}
